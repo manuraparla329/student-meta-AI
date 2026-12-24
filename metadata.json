@@ -1,0 +1,6 @@
+{
+  "name": "StudentMate AI",
+  "description": "Student Information Agent portal with CSV-backed student records, attendance reporting, Chart.js analytics, and a tool-calling assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
